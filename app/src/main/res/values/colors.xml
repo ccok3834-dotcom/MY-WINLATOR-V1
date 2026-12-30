@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="win_bg_dark">#FF0A0F1A</color>
+    <color name="win_surface">#FF131C2E</color>
+    <color name="win_blue">#FF0A84FF</color>
+    <color name="win_blue_dark">#FF0057B8</color>
+    <color name="win_text_primary">#FFFFFFFF</color>
+    <color name="win_text_secondary">#FFB0BDD4</color>
+    <color name="win_taskbar">#EE0C121E</color>
+    <color name="win_danger">#FFD94646</color>
+</resources>

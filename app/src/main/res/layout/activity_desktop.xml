@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/desktopSurface"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_win11_desktop">
+
+    <!-- Desktop Icons Column -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/iconMyComputer"
+            android:layout_width="130dp"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#66131C2E"
+            android:text="My Computer"
+            android:textColor="@color/win_text_primary"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/iconFileExplorer"
+            android:layout_width="130dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:backgroundTint="#66131C2E"
+            android:text="File Explorer"
+            android:textColor="@color/win_text_primary"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/iconContainers"
+            android:layout_width="130dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:backgroundTint="#66131C2E"
+            android:text="Containers"
+            android:textColor="@color/win_text_primary"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/iconSettings"
+            android:layout_width="130dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:backgroundTint="#66131C2E"
+            android:text="Settings"
+            android:textColor="@color/win_text_primary"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/iconRecycleBin"
+            android:layout_width="130dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:backgroundTint="#66131C2E"
+            android:text="Recycle Bin"
+            android:textColor="@color/win_text_primary"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Draggable Virtual Window -->
+    <LinearLayout
+        android:id="@+id/virtualWindow"
+        android:layout_width="320dp"
+        android:layout_height="220dp"
+        android:layout_gravity="center"
+        android:background="@color/win_surface"
+        android:elevation="8dp"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:id="@+id/windowTitleBar"
+            android:layout_width="match_parent"
+            android:layout_height="34dp"
+            android:background="@color/win_blue"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="10dp"
+            android:paddingEnd="4dp">
+
+            <TextView
+                android:id="@+id/tvWindowTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Window"
+                android:textColor="@color/win_text_primary"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnWinMin"
+                android:layout_width="34dp"
+                android:layout_height="30dp"
+                android:backgroundTint="@color/win_blue_dark"
+                android:padding="0dp"
+                android:text="_"
+                android:textColor="@color/win_text_primary" />
+
+            <Button
+                android:id="@+id/btnWinMax"
+                android:layout_width="34dp"
+                android:layout_height="30dp"
+                android:layout_marginStart="2dp"
+                android:backgroundTint="@color/win_blue_dark"
+                android:padding="0dp"
+                android:text="□"
+                android:textColor="@color/win_text_primary" />
+
+            <Button
+                android:id="@+id/btnWinClose"
+                android:layout_width="34dp"
+                android:layout_height="30dp"
+                android:layout_marginStart="2dp"
+                android:backgroundTint="@color/win_danger"
+                android:padding="0dp"
+                android:text="X"
+                android:textColor="@color/win_text_primary" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvWindowContent"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fontFamily="monospace"
+            android:padding="12dp"
+            android:textColor="@color/win_text_primary"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Start Menu Panel -->
+    <LinearLayout
+        android:id="@+id/startMenuPanel"
+        android:layout_width="240dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="48dp"
+        android:background="@color/win_surface"
+        android:elevation="12dp"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MY Winlator V1 · Start"
+            android:textColor="@color/win_blue"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnExitDesktop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/win_danger"
+            android:text="Exit to Launcher"
+            android:textColor="@color/win_text_primary" />
+    </LinearLayout>
+
+    <!-- Bottom Taskbar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_gravity="bottom"
+        android:background="@color/win_taskbar"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp">
+
+        <Button
+            android:id="@+id/btnStartMenu"
+            android:layout_width="wrap_content"
+            android:layout_height="34dp"
+            android:backgroundTint="@color/win_blue"
+            android:text="Start"
+            android:textColor="@color/win_text_primary"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnVirtualKeyboard"
+            android:layout_width="wrap_content"
+            android:layout_height="34dp"
+            android:layout_marginStart="10dp"
+            android:backgroundTint="@color/win_surface"
+            android:text="Keyboard"
+            android:textColor="@color/win_text_primary"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Virtual Mouse Pointer -->
+    <View
+        android:id="@+id/virtualMousePointer"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:background="@color/win_blue"
+        android:elevation="16dp" />
+</FrameLayout>

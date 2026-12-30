@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MYWinlator" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/win_blue</item>
+        <item name="colorPrimaryVariant">@color/win_blue_dark</item>
+        <item name="colorOnPrimary">@color/win_text_primary</item>
+        <item name="android:windowBackground">@color/win_bg_dark</item>
+        <item name="android:statusBarColor">@color/win_bg_dark</item>
+    </style>
+</resources>
